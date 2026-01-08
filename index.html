@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Joha Dev</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>git push -u origin main
+    <header>
+        <h1>Joha Dev</h1>
+        <div class="categories">
+            <button data-genre="all" class="active">All</button>
+            <button data-genre="35">Comedy</button>
+            <button data-genre="28">Action</button>
+            <button data-genre="16">Animation</button>
+            <button data-genre="27">Horror</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="movies" class="movies"></div>
+    </main>
+
+    <div id="movie-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-btn">&times;</button>
+
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="movie">
+
+                <div class="modal-info">
+                    <h2 id="modal-title"></h2>
+
+                    <p><strong>Release date:</strong> <span id="modal-date"></span></p>
+                    <p><strong>Popularity:</strong> <span id="modal-popularity"></span></p>
+                    <p><strong>Original language:</strong> <span id="modal-lang"></span></p>
+
+                    <h3>Overview:</h3>
+                    <p id="modal-overview"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
